@@ -1,0 +1,1 @@
+{"description":"One-line roast of a smart fridge that refuses to open after midnight (make.fun bounty entry)","license":"MIT","main":"main.ts","name":"midnight-fridge-roast","scripts":{"check":"node check.mjs","start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
